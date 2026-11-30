@@ -15,8 +15,8 @@ Claude follows this guide on every edit. Change anything here at any time.
 - **Captions:** ask before adding; if added, keep them inside the vertical safe area (away from the top and bottom UI)
 - **Look:** keep the original look of the footage; no extra effects unless asked
 - **Music:** none unless asked
-- **Audio:** normalize voice to about -14 LUFS
+- **Audio:** final mix -12 LUFS, -1 dBTP (see style.md)
 
 ## Notes
-- If a `Reference/` video exists, match its style over these defaults.
+- `style.md` is my full style (built from `Reference/`). It overrides the defaults above.
 - Never overwrite files in `Raw/`.
